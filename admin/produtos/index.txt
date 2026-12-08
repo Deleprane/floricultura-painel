@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/floricultura-painel/_next/static/chunks/1cvv2oyvkddxx.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/floricultura-painel/_next/static/chunks/0t6ssvosltl8w.js"
+6:"/floricultura-painel/_next/static/chunks/35tfc3-9a54y1.js"
+7:"/floricultura-painel/_next/static/chunks/31b3p5lla6815.js"
+8:I[36768,["$2","$5","$6","$7"],"default"]
+9:I[42859,["$2"],"Ondinha"]
+c:"ClientSegmentRoot"
+d:I[92825,["$2"],"$c"]
+e:"/floricultura-painel/_next/static/chunks/2pwq2q0i5zq_d.js"
+f:I[78044,["$2","$e","$6"],"default"]
+14:I[47257,["$2"],"ClientPageRoot"]
+15:"/floricultura-painel/_next/static/chunks/30gcooddscqd-.js"
+16:I[63382,["$2","$e","$6","$15"],"default"]
+19:I[97367,["$2"],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1c:"ViewportBoundary"
+1d:I[97367,["$2"],"$1c"]
+1f:"MetadataBoundary"
+20:I[97367,["$2"],"$1f"]
+22:I[68027,["$2"],"default",1]
+:HL["/floricultura-painel/_next/static/chunks/1mvjod52gvco4.css","style"]
+:HL["/floricultura-painel/_next/static/media/3679aa72a9b9035f-s.p.0h6ig86gwutp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/floricultura-painel/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/floricultura-painel/_next/static/media/d5d24d76f75e2625-s.p.1sj2vuw194_rx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+12:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L14",null,{"Component":"$16","serverProvidedParams":{"searchParams":{},"params":"$b:0:1:d:r:props:children:1:props:serverProvidedParams:params","promises":["$@17","$@18"]}}],[["$","script","script-0",{"src":"/floricultura-painel/_next/static/chunks/30gcooddscqd-.js","async":true,"nonce":"$undefined"}]],["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":"produtos","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$12"},"c":"$Q13"}]]
+b:[["children",{"s":"(painel)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/floricultura-painel/_next/static/chunks/2pwq2q0i5zq_d.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/floricultura-painel/_next/static/chunks/35tfc3-9a54y1.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"Component":"$f","slots":{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{},"promises":["$@10"]}}]]}],"p":false,"v":null},"c":"$Q11"}]]
+a:[["children",{"s":"admin","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"tema-painel min-h-dvh","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],"p":false,"v":null},"c":"$Qb"}]]
+0:{"P":null,"c":["","admin","produtos",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/floricultura-painel/_next/static/chunks/1mvjod52gvco4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/floricultura-painel/_next/static/chunks/1cvv2oyvkddxx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","className":"shTfkG_variable s8BzDG_variable j_oe6q_variable","children":["$","body",null,{"className":"min-h-dvh antialiased","children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L8",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":"$L21"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$22",[["$","link","0",{"rel":"stylesheet","href":"/floricultura-painel/_next/static/chunks/1mvjod52gvco4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"4dbHb_fvWUoIn67NeJ_bg"}
+12:C
+10:"$b:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+17:{}
+18:"$b:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fffaf6"}]]
+1b:null
+21:[["$","title","0",{"children":"Painel da loja"}],["$","meta","1",{"name":"description","content":"Buquês, arranjos, cestas e orquídeas em Barra de São Francisco/ES. Escolha no site e confirme pelo WhatsApp."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]

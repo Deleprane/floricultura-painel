@@ -1,0 +1,6 @@
+:HL["/floricultura-painel/_next/static/chunks/1mvjod52gvco4.css","style"]
+:HL["/floricultura-painel/_next/static/media/3679aa72a9b9035f-s.p.0h6ig86gwutp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/floricultura-painel/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/floricultura-painel/_next/static/media/d5d24d76f75e2625-s.p.1sj2vuw194_rx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"4dbHb_fvWUoIn67NeJ_bg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
